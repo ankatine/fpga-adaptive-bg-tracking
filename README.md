@@ -16,7 +16,7 @@ into the background (AS1) while permanent scene changes still are (AS2).
 
 | Step | Status |
 |---|---|
-| Proposal | Done (`docs/proposal/`) |
+| Proposal | Done (accepted by TÜBİTAK) |
 | Algorithm selection and initial pipeline design | Done (`docs/design/`) |
 | Three candidate pipelines defined: A (minimal memory), B (middle), C (maximal on-chip) | Done |
 | Pipeline A: Python model | In progress (Researcher 1) |
@@ -29,10 +29,8 @@ into the background (AS1) while permanent scene changes still are (AS2).
 
 ```
 docs/
-  proposal/        TÜBİTAK 2209-A proposal
   design/          initial pipeline design v1 (professor and team versions)
   pipeline_c/      Pipeline C design and results (professor version)
-  LINKS.md         the working documents (algorithm guide, team split, technical docs)
   test_videos.md   the shared CDnet tuning and test lists
 pipelines/
   pipeline_a/      minimal memory (Researcher 1)
