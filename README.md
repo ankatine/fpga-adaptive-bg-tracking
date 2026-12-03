@@ -35,7 +35,7 @@ docs/
 pipelines/
   pipeline_a/      minimal memory (Researcher 1)
   pipeline_b/      middle memory (Researcher 2)
-  pipeline_c/      maximal memory (Researcher 3): code, parameters, results
+  pipeline_c/      maximal memory (Researcher 3, Kaan Cetin): code, parameters, results
 ```
 
 Each pipeline is written independently, from scratch, by its owner. Shared between them
