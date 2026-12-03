@@ -1,5 +1,9 @@
 # FPGA-Based Adaptive Background Modeling for Real-Time Multi-Object Tracking
 
+[![Pipeline C demo](https://img.youtube.com/vi/-KNS56vyirI/hqdefault.jpg)](https://www.youtube.com/watch?v=-KNS56vyirI)
+
+*Demo (2 min): left, input with tracks (green moving, orange stationary, red released); right, foreground mask. Test videos: CDnet 2014.*
+
 TÜBİTAK 2209-A graduation project. A background-subtraction and multi-object tracking
 pipeline at 320×240, 30 FPS, designed for a Zynq-7020 (PYNQ-Z2): pixel stages in the PL
 (FPGA), blob extraction and tracking on the PS (ARM). The research contribution is a
