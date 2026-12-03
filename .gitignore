@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Datasets and generated outputs (too large for git)
+videoinputs/
+dataset/
+data/
+runs/
+*.mp4
+*.avi
+*.zip
+*.7z
+
+# Tuning output written next to the code; copy into results/ when a round is final
+pipelines/*/params_tuned.json
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

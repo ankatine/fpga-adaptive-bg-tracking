@@ -1,0 +1,6 @@
+category,videos,mean_F
+baseline,3,0.8194
+intermittentObjectMotion,4,0.4058
+dynamicBackground,3,0.7171
+shadow,3,0.8237
+all,13,0.6695
