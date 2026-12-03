@@ -2,6 +2,8 @@
 
 [![Pipeline C demo](https://img.youtube.com/vi/-KNS56vyirI/hqdefault.jpg)](https://www.youtube.com/watch?v=-KNS56vyirI)
 
+[Watch the demo on YouTube](https://youtu.be/-KNS56vyirI)
+
 *Demo (2 min): left, input with tracks (green moving, orange stationary, red released); right, foreground mask. Test videos: CDnet 2014.*
 
 TÜBİTAK 2209-A graduation project. A background-subtraction and multi-object tracking
